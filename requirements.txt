@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+matplotlib
+networkx
+scikit-learn
+opencv-python
+tqdm
+torch
+torch-geometric
+jupyterlab

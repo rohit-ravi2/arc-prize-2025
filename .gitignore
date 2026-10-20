@@ -1,0 +1,22 @@
+# competition data (download separately, see README)
+arc-prize-2025/
+data/
+
+# model checkpoints and replay buffers written by the notebooks
+checkpoints*/
+*.pt
+*.pkl
+*.npz
+
+# outputs
+submission*.json
+preds_raw.npz
+*.csv
+errors/
+phaseF_summary/
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
