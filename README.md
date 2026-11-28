@@ -8,6 +8,17 @@ program priors and search.
 
 Status: work in progress.
 
+## Competition standing
+
+- **Final leaderboard rank and score:** not recorded in this repository or in my notes, so I am not stating one. The repo
+  documents approaches, not an established benchmark result.
+- **What worked:** a reusable backbone (D4 symmetry canonicalisation, a small grid DSL, exact-match ranking of candidate
+  programs) that each of the eleven iterations improved one stage of.
+- **What didn't:** tasks needing a new primitive or a composition of three or more primitives were outside the DSL and search
+  depth, the symmetry detector was never wired cleanly into the proposer, and I never built a validation split that tracked
+  the Kaggle leaderboard reliably.
+- **Lesson:** without a validation split that tracks the leaderboard, iteration is guesswork.
+
 ## The problem
 
 Each ARC task gives a handful of example grids (up to 30x30, ten colours) and asks for the output on a new input. The
